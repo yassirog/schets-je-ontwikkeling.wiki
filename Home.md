@@ -1,1 +1,1 @@
-Welcome to the schets-je-ontwikkeling wiki!
+Welkom bij mijn Metafoor Praatplaat schets ontwikkeling.
